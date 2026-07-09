@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:kanryo/pages/TaskDetailPage.dart';
 
-import '../utils/goto.dart';
+import '../utils/Navigate.dart';
 
 class TaskListPage extends StatefulWidget {
   const TaskListPage({super.key});
@@ -14,9 +14,13 @@ class _TaskListPageState extends State<TaskListPage> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      child: ElevatedButton(
-        onPressed: goto(TaskDetailPage('aaa'), context),
-        child: Text('Details'),
+      child: Column(
+        children: [
+          ElevatedButton(
+            onPressed: Navigate.to(TaskDetailPage('aaa'), context),
+            child: Text('Details'),
+          ),
+        ],
       ),
     );
   }

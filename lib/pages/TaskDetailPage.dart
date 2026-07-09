@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../utils/Navigate.dart';
+
 class TaskDetailPage extends StatelessWidget {
   final String id;
 
@@ -10,9 +12,7 @@ class TaskDetailPage extends StatelessWidget {
         children: [
           Text('Task $id'),
           ElevatedButton(
-            onPressed: () {
-              Navigator.of(context).pop();
-            },
+            onPressed: Navigate.back(context),
             child: Text('Go Back'),
           ),
         ],
